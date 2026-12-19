@@ -205,7 +205,7 @@
                 android:ellipsize="end"
                 android:lineSpacingExtra="2dp"
                 android:maxLines="2"
-                android:text="Avg — · Max — · Min —"
+                android:text="Avg - · Max - · Min -"
                 android:textColor="@color/text_secondary"
                 android:textSize="12sp" />
 

@@ -337,7 +337,7 @@ object ReportExporter {
         val appCountText = when {
             content.appCount > 0 -> content.appCount.toString()
             apps.isNotEmpty() -> apps.size.toString()
-            else -> "—"
+            else -> "-"
         }
         val lines = mutableListOf<Line>()
         lines += Line(
@@ -369,7 +369,7 @@ object ReportExporter {
             apps.forEachIndexed { index, app ->
                 lines += Line(
                     text = "${content.rankOffset + index + 1}. ${appTitle(app)}" +
-                        " — Size: ${storageText(app)}",
+                        " - Size: ${storageText(app)}",
                     style = Style.APP,
                     keepWithNext = true
                 )
@@ -440,7 +440,7 @@ object ReportExporter {
         return if (app.usageAvailable) {
             Formatters.usageDuration(app.usageTimeMs)
         } else {
-            "—"
+            "-"
         }
     }
 
@@ -449,7 +449,7 @@ object ReportExporter {
         return if (app.storageAvailable && bytes != null) {
             Formatters.bytes(bytes)
         } else {
-            "—"
+            "-"
         }
     }
 
@@ -457,16 +457,16 @@ object ReportExporter {
         return if (app.lastUsedMs > 0L) {
             Formatters.exactDateTime(app.lastUsedMs)
         } else {
-            "—"
+            "-"
         }
     }
 
     private fun generatedText(timestamp: Long): String {
-        return if (timestamp > 0L) Formatters.exactDateTime(timestamp) else "—"
+        return if (timestamp > 0L) Formatters.exactDateTime(timestamp) else "-"
     }
 
     private fun valueOrDash(value: String?): String {
-        return value?.trim()?.ifEmpty { null } ?: "—"
+        return value?.trim()?.ifEmpty { null } ?: "-"
     }
 
     private fun staticLayout(text: String, paint: TextPaint, width: Int): StaticLayout {

@@ -62,7 +62,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:maxLines="1"
-                android:text="Usage —"
+                android:text="Usage -"
                 android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
 
@@ -72,7 +72,7 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1.15"
                 android:maxLines="1"
-                android:text="Storage —"
+                android:text="Storage -"
                 android:textColor="@color/text_secondary"
                 android:textSize="11sp" />
         </LinearLayout>

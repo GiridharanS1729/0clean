@@ -77,10 +77,10 @@ class AppAdapter(
         holder.name.text = app.label
         holder.packageName.text = app.packageName
         holder.usage.text = "Usage ${
-            if (app.usageAvailable) Formatters.usageDuration(app.usageTimeMs) else "—"
+            if (app.usageAvailable) Formatters.usageDuration(app.usageTimeMs) else "-"
         }"
         holder.storage.text = "Storage ${
-            if (app.storageBytes != null) Formatters.bytes(app.storageBytes) else "—"
+            if (app.storageBytes != null) Formatters.bytes(app.storageBytes) else "-"
         }"
         holder.lastUsed.text = when {
             !app.usageAccessGranted -> "Usage access is off"

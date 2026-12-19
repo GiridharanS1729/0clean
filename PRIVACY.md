@@ -31,7 +31,7 @@ This information is used only to render the app's screens and reports. It is not
 
 Usage Access is a special Android permission that you grant in system settings. 0clean uses it for app usage and storage analytics. You can revoke it at any time in Android settings.
 
-### Accessibility — optional
+### Accessibility - optional
 
 Accessibility is needed only if you use the Stop or Cache buttons. Android does not let a normal app force-stop another app or clear another app's cache directly.
 

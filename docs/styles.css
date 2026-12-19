@@ -660,6 +660,102 @@ code {
   border-radius: 6px;
 }
 
+.changelog-section {
+  padding-top: 30px;
+}
+
+.changelog-list {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.changelog-item {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 24px;
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.015));
+  border-radius: var(--radius);
+}
+
+.changelog-item:first-child {
+  border-color: rgba(66, 215, 182, 0.32);
+  background: linear-gradient(130deg, rgba(66, 215, 182, 0.1), rgba(255, 255, 255, 0.02));
+}
+
+.changelog-version {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.version-tag {
+  display: inline-flex;
+  padding: 6px 12px;
+  color: var(--teal);
+  background: rgba(66, 215, 182, 0.09);
+  border: 1px solid rgba(66, 215, 182, 0.24);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.01em;
+}
+
+.version-label {
+  color: var(--lime);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.changelog-copy h3 {
+  margin-bottom: 8px;
+  font-size: 1.08rem;
+}
+
+.changelog-copy p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.changelog-about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  margin-top: 24px;
+  padding: 30px 34px;
+  border: 1px solid rgba(66, 215, 182, 0.25);
+  background: linear-gradient(130deg, rgba(66, 215, 182, 0.12), rgba(255, 255, 255, 0.025));
+  border-radius: var(--radius);
+}
+
+.changelog-about .eyebrow {
+  margin-bottom: 10px;
+}
+
+.changelog-about h3 {
+  margin-bottom: 8px;
+  font-size: 1.4rem;
+}
+
+.changelog-about p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.changelog-about .button {
+  flex: 0 0 auto;
+}
+
 .faq-section {
   padding-top: 30px;
 }
@@ -767,11 +863,27 @@ details p {
   .privacy-grid {
     gap: 40px;
   }
+
+  .changelog-item {
+    grid-template-columns: 120px 1fr;
+  }
 }
 
 @media (max-width: 760px) {
   .shell {
     width: min(100% - 28px, var(--shell));
+  }
+
+  .changelog-item {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 22px;
+  }
+
+  .changelog-about {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 24px;
   }
 
   .nav-toggle {

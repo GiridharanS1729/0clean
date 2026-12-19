@@ -14,7 +14,7 @@ object Formatters {
     private const val HOUR_MS = 60L * MINUTE_MS
 
     fun bytes(value: Long?): String {
-        if (value == null || value < 0) return "—"
+        if (value == null || value < 0) return "-"
         if (value < 1024) return "$value B"
         val units = arrayOf("KB", "MB", "GB", "TB")
         var size = value.toDouble()
@@ -27,12 +27,12 @@ object Formatters {
     }
 
     fun kilobytes(value: Long): String {
-        if (value <= 0) return "—"
+        if (value <= 0) return "-"
         return bytes(value * 1024)
     }
 
     fun percent(value: Double, available: Boolean = true): String {
-        if (!available) return "—"
+        if (!available) return "-"
         return String.format(Locale.US, "%.1f%%", value)
     }
 
@@ -42,7 +42,7 @@ object Formatters {
     }
 
     fun usageDuration(milliseconds: Long?): String {
-        if (milliseconds == null || milliseconds < 0) return "—"
+        if (milliseconds == null || milliseconds < 0) return "-"
         if (milliseconds == 0L) return "0m"
         if (milliseconds < 60_000L) return "<1m"
         val totalMinutes = milliseconds / 60_000L
@@ -57,12 +57,12 @@ object Formatters {
     }
 
     fun exactDateTime(timestamp: Long): String {
-        if (timestamp <= 0L) return "—"
+        if (timestamp <= 0L) return "-"
         return exactDateTimeFormatter.format(Instant.ofEpochMilli(timestamp))
     }
 
     fun relativeTime(timestamp: Long, now: Long = System.currentTimeMillis()): String {
-        if (timestamp <= 0L) return "—"
+        if (timestamp <= 0L) return "-"
         val isFuture = timestamp > now
         val elapsed = if (isFuture) timestamp - now else now - timestamp
         val direction = if (isFuture) "from now" else "ago"

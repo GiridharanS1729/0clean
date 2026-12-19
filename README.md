@@ -10,7 +10,7 @@ Privacy: [PRIVACY.md](PRIVACY.md)
 
 - App label: **0clean**
 - Package: `com.giridharans1729.clean`
-- Version: `1.0.0`
+- Version: `1.1.0`
 - Minimum Android: 10 / API 29
 - Target Android: API 35
 - Release size: under 1 MB
@@ -65,9 +65,9 @@ The release build is minified and resource-shrunk, with a 1,000,000-byte APK siz
 
 ## Project layout
 
-- `app/` — native Kotlin Android app.
-- `docs/` — static project website served by GitHub Pages.
-- `PRIVACY.md` — privacy and permission notes.
+- `app/` - native Kotlin Android app.
+- `docs/` - static project website served by GitHub Pages.
+- `PRIVACY.md` - privacy and permission notes.
 
 ## Support
 

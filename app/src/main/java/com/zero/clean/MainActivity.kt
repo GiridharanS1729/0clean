@@ -48,6 +48,7 @@ class MainActivity : Activity() {
     private lateinit var storageAnalysisText: TextView
     private lateinit var usageAccessButton: ImageButton
     private lateinit var refreshButton: Button
+    private lateinit var settingsButton: ImageButton
     private lateinit var selectModeButton: Button
     private lateinit var searchInput: EditText
     private lateinit var sortSpinner: Spinner
@@ -93,7 +94,7 @@ class MainActivity : Activity() {
     private val maintenancePackages = mutableSetOf<String>()
     private val storageBaseline = mutableMapOf<String, StorageBaseline>()
     private var storageAnalysisPending = false
-    private var deviceStorageText = "—"
+    private var deviceStorageText = "-"
 
     private data class StorageBaseline(
         val totalBytes: Long?,
@@ -136,6 +137,7 @@ class MainActivity : Activity() {
         usageStatus = findViewById(R.id.usageStatus)
         storageAnalysisText = findViewById(R.id.storageAnalysisText)
         refreshButton = findViewById(R.id.refreshButton)
+        settingsButton = findViewById(R.id.settingsButton)
         selectModeButton = findViewById(R.id.selectModeButton)
         searchInput = findViewById(R.id.searchInput)
         sortSpinner = findViewById(R.id.sortSpinner)
@@ -321,6 +323,9 @@ class MainActivity : Activity() {
             repository.invalidateCache()
             loadAppsMetadata()
         }
+        settingsButton.setOnClickListener {
+            startActivity(Intent(this, SettingsActivity::class.java))
+        }
         periodTodayButton.setOnClickListener { setPeriod(UsagePeriod.TODAY) }
         periodWeekButton.setOnClickListener { setPeriod(UsagePeriod.WEEK) }
         periodMonthButton.setOnClickListener { setPeriod(UsagePeriod.MONTH) }
@@ -424,8 +429,8 @@ class MainActivity : Activity() {
 
     private fun updateSortDirectionButton() {
         sortDirectionButton.text = when {
-            sortField == SortField.NAME && sortDirection == SortDirection.ASC -> "A–Z"
-            sortField == SortField.NAME -> "Z–A"
+            sortField == SortField.NAME && sortDirection == SortDirection.ASC -> "A-Z"
+            sortField == SortField.NAME -> "Z-A"
             sortField == SortField.LAST_USED && sortDirection == SortDirection.DESC -> "Recent"
             sortField == SortField.LAST_USED -> "Oldest"
             sortDirection == SortDirection.DESC -> "High"
@@ -720,7 +725,7 @@ class MainActivity : Activity() {
         screenTimeValue.text = if (snapshot.usageAvailable) {
             Formatters.usageDuration(snapshot.apps.sumOf { it.usageTimeMs })
         } else {
-            "—"
+            "-"
         }
         appsValue.text = snapshot.apps.size.toString()
         deviceStorageText = "${Formatters.bytes(snapshot.availableStorageBytes)} free of " +
@@ -803,9 +808,9 @@ class MainActivity : Activity() {
         usageDataAvailable = false
         analyticsStale = false
         usageDurationMs = 0L
-        deviceStorageText = "—"
-        screenTimeValue.text = "—"
-        ramValue.text = "—"
+        deviceStorageText = "-"
+        screenTimeValue.text = "-"
+        ramValue.text = "-"
         updateUsageAccessUi()
         applyView()
         updateLoadingUi()
@@ -847,7 +852,7 @@ class MainActivity : Activity() {
         if (selected.isEmpty()) return
         val total = selected.sumOf { it.storageBytes ?: 0L }
         val lines = selected.joinToString("\n") { app ->
-            "${app.label} — ${Formatters.bytes(app.storageBytes)}"
+            "${app.label} - ${Formatters.bytes(app.storageBytes)}"
         }
         AlertDialog.Builder(this)
             .setTitle("${selected.size} selected • ${Formatters.bytes(total)}")

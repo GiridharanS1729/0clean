@@ -202,12 +202,12 @@ class AppDetailsActivity : Activity() {
     }
 
     private fun formatUsage(value: Long, available: Boolean): String {
-        return if (available) Formatters.usageDuration(value) else "—"
+        return if (available) Formatters.usageDuration(value) else "-"
     }
 
     private fun firstOpenedText(details: UsageRepository.PackageUsageDetails): String {
         return when {
-            !details.todayAvailable || !details.firstForegroundAvailable -> "—"
+            !details.todayAvailable || !details.firstForegroundAvailable -> "-"
             details.firstForegroundTodayMs != null ->
                 Formatters.exactDateTime(details.firstForegroundTodayMs)
             details.todayUsageMs > 0L -> "Before 00:00"
@@ -250,8 +250,8 @@ class AppDetailsActivity : Activity() {
                 "Usage unavailable"
             },
             foregroundTimeText = formatUsage(loaded.todayUsageMs, loaded.todayAvailable),
-            ramText = "—",
-            deviceStorageText = "—",
+            ramText = "-",
+            deviceStorageText = "-",
             scopeLabel = loaded.label,
             topUsage = listOf(app),
             topStorage = listOf(app),
