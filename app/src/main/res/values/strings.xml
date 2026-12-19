@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">0clean</string>
+    <string name="accessibility_service_description">0clean can tap Force stop or Clear cache in Android App Info when you request it. It turns itself off when you quit 0clean and never taps Clear storage or Clear data.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="teal_dark">#80CBC4</color>
+    <color name="teal">#80CBC4</color>
+    <color name="accent_soft">#28544F</color>
+    <color name="background">#101617</color>
+    <color name="surface">#182123</color>
+    <color name="surface_alt">#202B2D</color>
+    <color name="text_primary">#E7EFF0</color>
+    <color name="text_secondary">#A6B5B8</color>
+    <color name="stroke">#2D3B3E</color>
+    <color name="chip_background">#223033</color>
+    <color name="chip_selected">#28544F</color>
+    <color name="danger">#FFB4AB</color>
+    <color name="danger_soft">#4A2522</color>
+    <color name="success">#8DD6B2</color>
+    <color name="warning">#FFC978</color>
+    <color name="status_background">#1D3431</color>
+</resources>
