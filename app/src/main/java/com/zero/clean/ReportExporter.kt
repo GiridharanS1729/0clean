@@ -17,7 +17,7 @@ import java.io.File
 import java.io.FileOutputStream
 
 object ReportExporter {
-    const val AUTHORITY = "com.zero.clean.reports"
+    const val AUTHORITY = "com.giridharans1729.clean.reports"
 
     private const val PNG_WIDTH = 1080
     private const val PNG_MAX_HEIGHT = 4096

@@ -8,7 +8,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.zero.clean"
+        applicationId = "com.giridharans1729.clean"
         minSdk = 29
         targetSdk = 35
         versionCode = 1

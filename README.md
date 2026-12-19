@@ -2,14 +2,14 @@
 
 **Private, offline Android usage and storage analytics.**
 
-Website: [giridharans1729.github.io/0clean](https://giridharans1729.github.io/0clean/)  
+Website: [0clean.vercel.app](https://0clean.vercel.app)  
 Download: [Latest APK](https://github.com/GiridharanS1729/0clean/releases/latest)  
 Privacy: [PRIVACY.md](PRIVACY.md)
 
 0clean helps you understand app foreground time, last-used times, and app/data/cache storage without sending anything off your phone. It has **no internet permission**, no account, no ads, no analytics, and no tracking SDKs.
 
 - App label: **0clean**
-- Package: `com.zero.clean`
+- Package: `com.giridharans1729.clean`
 - Version: `1.0.0`
 - Minimum Android: 10 / API 29
 - Target Android: API 35
@@ -71,6 +71,6 @@ The release build is minified and resource-shrunk, with a 1,000,000-byte APK siz
 
 ## Support
 
-If 0clean is useful to you, you can [buy me a coffee](https://buymeacoffee.com/giridharans).
+If 0clean is useful to you, you can [buy me a coffee](https://buymeacoffee.com/giridharans1729).
 
 More about me: [giridharans.vercel.app](https://giridharans.vercel.app).
