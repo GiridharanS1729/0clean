@@ -279,7 +279,7 @@ class MainActivity : Activity() {
                 id: Long
             ) {
                 sortField = SortField.values()[position]
-                        updateSortDirectionButton()
+                updateSortDirectionButton()
                 applyView()
             }
 
@@ -288,7 +288,7 @@ class MainActivity : Activity() {
         updateSortDirectionButton()
         sortDirectionButton.setOnClickListener {
             sortDirection = sortDirection.toggled()
-                updateSortDirectionButton()
+            updateSortDirectionButton()
             applyView()
         }
     }
@@ -299,7 +299,7 @@ class MainActivity : Activity() {
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit
             override fun afterTextChanged(s: Editable?) {
                 searchQuery = s?.toString().orEmpty()
-                        applyView()
+                applyView()
             }
         })
     }

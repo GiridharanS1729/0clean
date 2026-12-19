@@ -1,14 +1,14 @@
 :root {
-  --bg: #071b19;
-  --bg-soft: #0b2521;
-  --surface: #10312b;
-  --surface-2: #143a33;
-  --text: #eefbf7;
-  --muted: #a7c8bf;
-  --teal: #42d7b6;
-  --teal-dark: #0b7d68;
-  --lime: #c9f77c;
-  --line: rgba(196, 242, 227, 0.14);
+  --bg: #080E1A;
+  --bg-soft: #0B1322;
+  --surface: #101A2C;
+  --surface-2: #152238;
+  --text: #F4FAFF;
+  --muted: #9BB0C7;
+  --teal: #00E5FF;
+  --teal-dark: #009AB5;
+  --lime: #B8F3FF;
+  --line: rgba(0, 229, 255, 0.14);
   --shadow: 0 24px 80px rgba(0, 0, 0, 0.32);
   --radius: 24px;
   --shell: 1180px;
@@ -26,8 +26,8 @@ body {
   margin: 0;
   color: var(--text);
   background:
-    radial-gradient(circle at 85% 8%, rgba(66, 215, 182, 0.15), transparent 28rem),
-    radial-gradient(circle at 5% 35%, rgba(201, 247, 124, 0.07), transparent 26rem),
+    radial-gradient(circle at 85% 8%, rgba(0, 229, 255, 0.14), transparent 28rem),
+    radial-gradient(circle at 5% 35%, rgba(184, 243, 255, 0.07), transparent 26rem),
     var(--bg);
   font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.6;
@@ -62,7 +62,7 @@ button, a {
   left: 10px;
   z-index: 100;
   padding: 10px 14px;
-  color: #06221c;
+  color: #04121A;
   background: var(--teal);
   border-radius: 10px;
   transform: translateY(-150%);
@@ -103,24 +103,29 @@ button, a {
 }
 
 .brand-mark {
-  width: 30px;
-  height: 30px;
-  border-radius: 10px;
-  background:
-    radial-gradient(circle at 68% 28%, var(--lime) 0 12%, transparent 13%),
-    linear-gradient(145deg, var(--teal), #1a8e7a);
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.18);
-  position: relative;
+  display: block;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  object-fit: contain;
+  background: none;
+  box-shadow: none;
 }
 
 .brand-mark::after {
-  content: "";
-  position: absolute;
-  inset: 8px;
-  border: 2px solid #06221c;
-  border-radius: 50%;
-  border-top-color: transparent;
-  transform: rotate(-35deg);
+  content: none;
+}
+
+.phone-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.phone-brand img {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
 }
 
 .site-nav {
@@ -152,7 +157,7 @@ button, a {
   justify-content: center;
   min-height: 50px;
   padding: 0 22px;
-  color: #05231c;
+  color: #04121A;
   background: var(--teal);
   border: 1px solid var(--teal);
   border-radius: 14px;
@@ -163,14 +168,14 @@ button, a {
 
 .button:hover {
   transform: translateY(-2px);
-  background: #67e5c7;
-  box-shadow: 0 12px 34px rgba(66, 215, 182, 0.18);
+  background: #72EFFF;
+  box-shadow: 0 12px 34px rgba(0, 229, 255, 0.18);
 }
 
 .button-small {
   min-height: 40px;
   padding-inline: 17px;
-  color: #05231c;
+  color: #04121A;
   font-size: 0.9rem;
 }
 
@@ -291,7 +296,7 @@ h3 {
   width: 90%;
   aspect-ratio: 1;
   border-radius: 50%;
-  background: rgba(66, 215, 182, 0.12);
+  background: rgba(0, 229, 255, 0.12);
   filter: blur(50px);
 }
 
@@ -301,7 +306,7 @@ h3 {
   padding: 20px;
   border: 1px solid rgba(255, 255, 255, 0.13);
   border-radius: 36px;
-  background: linear-gradient(160deg, #123a32, #091f1c);
+  background: linear-gradient(160deg, #101A2C, #080E1A);
   box-shadow: var(--shadow);
   transform: rotate(2deg);
 }
@@ -386,7 +391,7 @@ h3 {
   height: var(--h);
   min-height: 10px;
   border-radius: 7px 7px 3px 3px;
-  background: linear-gradient(180deg, var(--teal), #167c69);
+  background: linear-gradient(180deg, var(--teal), #008CA8);
 }
 
 .app-row {
@@ -403,14 +408,14 @@ h3 {
   width: 36px;
   height: 36px;
   place-items: center;
-  color: #06221c;
+  color: #04121A;
   border-radius: 11px;
   font-weight: 900;
 }
 
-.app-icon.social { background: #89e7d1; }
-.app-icon.video { background: #f3b6cb; }
-.app-icon.music { background: #f2d28a; }
+.app-icon.social { background: #80EFFF; }
+.app-icon.video { background: #B8F3FF; }
+.app-icon.music { background: #FFE69A; }
 
 .app-meta {
   min-width: 0;
@@ -504,8 +509,8 @@ h3 {
   height: 42px;
   place-items: center;
   color: var(--teal);
-  background: rgba(66, 215, 182, 0.1);
-  border: 1px solid rgba(66, 215, 182, 0.2);
+  background: rgba(0, 229, 255, 0.1);
+  border: 1px solid rgba(0, 229, 255, 0.2);
   border-radius: 13px;
   font-size: 1.25rem;
   font-weight: 800;
@@ -571,7 +576,7 @@ h3 {
   height: 64px;
   margin-bottom: 24px;
   place-items: center;
-  color: #06221c;
+  color: #04121A;
   background: var(--teal);
   border-radius: 20px;
   font-size: 2rem;
@@ -623,7 +628,7 @@ h3 {
   height: 36px;
   margin-bottom: 26px;
   place-items: center;
-  color: #06221c;
+  color: #04121A;
   background: var(--teal);
   border-radius: 12px;
   font-weight: 900;
@@ -656,7 +661,7 @@ h3 {
 code {
   padding: 2px 6px;
   color: var(--teal);
-  background: rgba(66, 215, 182, 0.08);
+  background: rgba(0, 229, 255, 0.08);
   border-radius: 6px;
 }
 
@@ -684,7 +689,7 @@ code {
 
 .changelog-item:first-child {
   border-color: rgba(66, 215, 182, 0.32);
-  background: linear-gradient(130deg, rgba(66, 215, 182, 0.1), rgba(255, 255, 255, 0.02));
+  background: linear-gradient(130deg, rgba(0, 229, 255, 0.1), rgba(255, 255, 255, 0.02));
 }
 
 .changelog-version {
@@ -733,8 +738,8 @@ code {
   gap: 28px;
   margin-top: 24px;
   padding: 30px 34px;
-  border: 1px solid rgba(66, 215, 182, 0.25);
-  background: linear-gradient(130deg, rgba(66, 215, 182, 0.12), rgba(255, 255, 255, 0.025));
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  background: linear-gradient(130deg, rgba(0, 229, 255, 0.12), rgba(255, 255, 255, 0.025));
   border-radius: var(--radius);
 }
 
@@ -788,8 +793,8 @@ details p {
   justify-content: space-between;
   gap: 32px;
   padding: 42px;
-  border: 1px solid rgba(66, 215, 182, 0.25);
-  background: linear-gradient(130deg, rgba(66, 215, 182, 0.12), rgba(255, 255, 255, 0.025));
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  background: linear-gradient(130deg, rgba(0, 229, 255, 0.12), rgba(255, 255, 255, 0.025));
   border-radius: 30px;
 }
 
@@ -898,7 +903,7 @@ details p {
     flex-direction: column;
     gap: 0;
     padding: 12px;
-    background: #0d2924;
+    background: #0D1829;
     border: 1px solid var(--line);
     border-radius: 18px;
     box-shadow: var(--shadow);

@@ -39,6 +39,9 @@ class PrivacyActivity : Activity() {
 
             PERMISSIONS
             QUERY_ALL_PACKAGES lets 0clean list installed user apps. REORDER_TASKS lets it return to its own screen after Stop/Cache. Neither permission gives access to messages, passwords, notifications, or personal content.
+
+            THIRD-PARTY LINKS
+            Settings includes links to GitHub, Buy Me a Coffee, and the developer's portfolio. Tapping one opens your browser. No usage, storage, or report data is sent to those sites.
         """.trimIndent()
     }
 }

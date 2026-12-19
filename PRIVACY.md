@@ -57,7 +57,7 @@ PDF and PNG reports are generated locally. Sharing a report is always your choic
 
 ## Third-party links
 
-The project website links to GitHub, Buy Me a Coffee, and the author's personal website. Those sites have their own privacy policies. The Android app itself contains no web content and does not open these links.
+The app and website include links to GitHub, Buy Me a Coffee, and the author's personal website. Tapping one opens your browser. The app does not send usage, storage, or report data to those sites. Those sites have their own privacy policies.
 
 ## Changes
 

@@ -469,6 +469,7 @@ object ReportExporter {
         return value?.trim()?.ifEmpty { null } ?: "-"
     }
 
+    @android.annotation.SuppressLint("WrongConstant")
     private fun staticLayout(text: String, paint: TextPaint, width: Int): StaticLayout {
         return StaticLayout.Builder
             .obtain(text, 0, text.length, paint, width)

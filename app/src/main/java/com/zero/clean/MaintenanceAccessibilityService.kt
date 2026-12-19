@@ -759,18 +759,25 @@ class MaintenanceAccessibilityService : AccessibilityService() {
             try {
                 val activityManager =
                     getSystemService(android.app.ActivityManager::class.java)
-                activityManager?.moveTaskToFront(taskId, 0)
+                val taskExists = activityManager?.appTasks?.any {
+                    it.taskInfo?.taskId == taskId
+                } == true
+                if (taskExists) {
+                    activityManager?.moveTaskToFront(taskId, 0)
+                    return
+                }
             } catch (_: Throwable) {
                 // Fall through to a direct activity launch.
             }
         }
         try {
-            val intent = packageManager.getLaunchIntentForPackage(packageName) ?: return
-            intent.addFlags(
-                android.content.Intent.FLAG_ACTIVITY_NEW_TASK or
-                    android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP or
-                    android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP
-            )
+            val intent = android.content.Intent(this, MainActivity::class.java).apply {
+                addFlags(
+                    android.content.Intent.FLAG_ACTIVITY_NEW_TASK or
+                        android.content.Intent.FLAG_ACTIVITY_CLEAR_TOP or
+                        android.content.Intent.FLAG_ACTIVITY_SINGLE_TOP
+                )
+            }
             startActivity(intent)
         } catch (_: Throwable) {
             // The Back actions above are the primary return path.
