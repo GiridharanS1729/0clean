@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "ShizukuMaintenance"
+rootProject.name = "0clean"
 include(":app")

@@ -384,7 +384,7 @@ object ReportExporter {
                 )
             }
         }
-        lines += Line("No Shizuku, root, or ADB access is used.", Style.FOOTER)
+        lines += Line("No root, ADB, or special access is used.", Style.FOOTER)
         return lines
     }
 
