@@ -3,8 +3,10 @@
 **Private, offline Android usage and storage analytics.**
 
 Website: [0clean.vercel.app](https://0clean.vercel.app)  
-Download: [Latest APK](https://github.com/GiridharanS1729/0clean/releases/latest)  
-Privacy: [PRIVACY.md](PRIVACY.md)
+Download: [Latest APK](https://0clean.vercel.app/downloads/0clean-v1.1.0.apk)  
+Privacy: [0clean.vercel.app/privacy/](https://0clean.vercel.app/privacy/)  
+Changelog: [0clean.vercel.app/changelog/](https://0clean.vercel.app/changelog/)  
+LLMs: [llms.txt](https://0clean.vercel.app/llms.txt)
 
 0clean helps you understand app foreground time, last-used times, and app/data/cache storage without sending anything off your phone. It has **no internet permission**, no account, no ads, no analytics, and no tracking SDKs.
 

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://0clean.vercel.app/sitemap.xml
+
+LLMs: https://0clean.vercel.app/llms.txt

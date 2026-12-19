@@ -1,0 +1,47 @@
+# 0clean
+
+> 0clean is a fully free, offline Android app for usage analytics and storage cleanup. It is a privacy-first alternative to 1tapcleaner.
+
+## App facts
+
+- **Name:** 0clean
+- **Package:** `com.giridharans1729.clean`
+- **Platform:** Android 10 or newer
+- **Price:** Free, with no paid tier
+- **Network:** No INTERNET permission; works fully offline
+- **APK size:** 223,287 bytes (about 0.22 MB)
+- **Speed:** Built for fast startup and app-list loading, with a 200 ms loading target on supported devices
+- **Account:** Not required
+- **Ads and trackers:** None
+
+## What it does
+
+- Shows app foreground usage for today, 7 days, and 30 days.
+- Provides hourly, daily, and weekly charts with average, maximum, and minimum usage.
+- Shows app, user-data, cache, and total storage per app.
+- Supports select all, batch Stop, and batch Cache actions.
+- Re-reads storage after cache clearing and reports freed space.
+- Exports PDF and PNG reports for one app, selected apps, Top N, or all apps.
+- Uses exact Kolkata (IST) timestamps.
+- Offers optional Accessibility automation that only taps Force stop or Clear cache. It never taps Clear storage or Clear data.
+
+## Privacy
+
+**0clean does not collect, transmit, sell, or share your data.**
+
+*Your app list, usage history, storage statistics, and reports stay on your device.*
+
+The app has no internet permission, no account, no ads, no analytics SDKs, no tracking, no telemetry, and no cloud database. Usage Access is used for analytics. Accessibility is optional and only used for user-requested Stop or Cache actions. Reports are created locally and shared only when you choose to share them.
+
+## Pages
+
+- Home: https://0clean.vercel.app/
+- Privacy: https://0clean.vercel.app/privacy/
+- Changelog: https://0clean.vercel.app/changelog/
+- Download APK: https://0clean.vercel.app/downloads/0clean-v1.1.0.apk
+
+## Developer and sponsor
+
+- Developer: Giridharan S
+- Portfolio: https://giridharans.vercel.app
+- Sponsor: https://buymeacoffee.com/giridharans1729
